@@ -1,0 +1,15 @@
+{
+  "name": "greedy",
+  "description": "Outils Claude des Jardins de Greedy (lesjardinsdegreedy.fr)",
+  "owner": {
+    "name": "bettybweb",
+    "url": "https://github.com/bettybweb"
+  },
+  "plugins": [
+    {
+      "name": "jardins-de-greedy",
+      "source": "./plugins/jardins-de-greedy",
+      "description": "Écrire les fiches produit et les articles du blog des Jardins de Greedy, enregistrés en brouillon sur le site depuis Claude Code."
+    }
+  ]
+}

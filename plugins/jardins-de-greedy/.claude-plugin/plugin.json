@@ -1,0 +1,10 @@
+{
+  "name": "jardins-de-greedy",
+  "displayName": "Les Jardins de Greedy",
+  "version": "1.0.0",
+  "description": "Écrire les fiches produit et les articles du blog de lesjardinsdegreedy.fr, enregistrés en brouillon sur le site depuis Claude Code.",
+  "author": {
+    "name": "bettybweb",
+    "url": "https://github.com/bettybweb"
+  }
+}

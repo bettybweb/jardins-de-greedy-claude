@@ -54,7 +54,10 @@ Il fonctionne dans **Claude Code, sur Mac comme sur PC**. Le plugin n'installe r
 Ouvre Claude Code et parle-lui normalement, par exemple :
 
 - « J'ai un nouveau pothos à vendre : 40 cm pot compris, 25 €, 2 en stock. Les photos sont
-  dans Images/pothos. » La 1re photo : carrée, sur fond blanc, plante entière. Une photo
+  dans Images/pothos. » La 1re photo : carrée, sur fond blanc, plante entière. Si elle ne l'est
+  pas, Claude te donne un texte à coller dans ChatGPT avec ta photo et une photo d'exemple du
+  site (il faut un compte ChatGPT), puis vérifie que la plante n'a pas changé (il faut souvent
+  un second message pour que ChatGPT garde les vraies couleurs des feuilles). Une photo
   d'iPhone en HEIC est à exporter en JPEG d'abord (sur Mac, Claude s'en charge).
 - « Écris la fiche d'entretien du calathea. »
 - « Écris un article sur l'arrosage des plantes d'intérieur en hiver. »

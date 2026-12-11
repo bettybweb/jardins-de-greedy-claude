@@ -15,7 +15,7 @@ Demande à Thomas ce qu'il ne t'a pas déjà dit, en une seule fois :
   plante unique) ;
 - ce qui rend ce sujet particulier (feuillage, port, forme) : ses mots à lui, pas les tiens ;
 - les photos : une vue d'ensemble carrée sur fond blanc, et un gros plan (voir « Les photos »
-  dans SKILL.md).
+  dans SKILL.md ; si la vue d'ensemble n'est pas sur fond blanc, references/visuels-chatgpt.md).
 
 Tout le reste (famille, origine, exposition, arrosage, toxicité) relève de la botanique : tu
 peux le proposer, Thomas le valide.

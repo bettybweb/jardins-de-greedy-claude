@@ -88,9 +88,14 @@ Le site est en WebP : il convertit lui-même chaque photo reçue (JPEG ou PNG) e
 - **Photo principale d'un produit** : carrée, fond blanc, plante entière et centrée, pot
   compris ; 1200 × 1200 idéalement, 1000 px au moins. Rien ne la recadre avant l'envoi : une
   photo qui n'est pas carrée est coupée au centre par le site, et y perd le pot ou le haut de la
-  plante. Si elle n'est pas carrée sur fond blanc, dis-le à Thomas **avant** de l'envoyer.
-- **2e photo** : gros plan, ou la plante chez Thomas. Elle apparaît au survol de la carte dans
-  la boutique, coupée en carré au centre.
+  plante. Si elle n'est pas carrée sur fond blanc, ne l'envoie pas : donne à Thomas le prompt
+  ChatGPT de `references/visuels-chatgpt.md` (le même pour toutes les plantes) et la photo
+  d'exemple `assets/exemple-photo-produit.jpg` à joindre avec la sienne, puis **compare** l'image
+  obtenue à sa photo avant de l'envoyer (ChatGPT peut changer la plante, et le client doit
+  recevoir celle de la photo).
+- **2e photo** : gros plan du feuillage dans son vrai décor, ou la plante chez Thomas. Une vraie
+  photo, sans ChatGPT. Elle apparaît au survol de la carte dans la boutique, coupée en carré au
+  centre.
 - **Bandeau d'article** (fiche d'entretien comprise) : photo en paysage, sujet au centre,
   1920 px de large idéalement. Le site en fait une bande 4:1 en haut de l'article et une vignette
   16:9 dans le blog. Pour une nouvelle fiche, demande à Thomas une photo de la plante en paysage.
